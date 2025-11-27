@@ -6,6 +6,7 @@ langchain-text-splitters
 langchain-ollama
 chromadb
 sentence-transformers
+rank_bm25
 pymupdf
 streamlit
 ollama

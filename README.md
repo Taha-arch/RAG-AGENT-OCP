@@ -13,7 +13,7 @@ Ce projet implémente un agent RAG (Retrieval Augmented Generation) local pour r
 1.  **Prérequis**:
     - Python 3.8+
     - Ollama installé et lancé (`ollama serve`)
-    - Modèle Mistral : `ollama pull mistral-cpu`
+    - Modèle Mistral : `ollama pull mistral:7b-instruct-q4_K_M`
 
 2.  **Installation des dépendances**:
     ```bash
