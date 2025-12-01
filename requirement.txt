@@ -9,4 +9,6 @@ sentence-transformers
 rank_bm25
 pymupdf
 streamlit
-ollama
+torch
+torchvision
+torchaudio --index-url https://download.pytorch.org/whl/cu121
